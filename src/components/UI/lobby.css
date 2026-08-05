@@ -1,0 +1,114 @@
+.lobby-root {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(60, 42, 28, 0.55), transparent 55%),
+    linear-gradient(160deg, #1a1410 0%, #0a0908 55%, #120e0c 100%);
+  color: #f2e6d4;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+}
+
+.lobby-panel {
+  width: min(420px, 100%);
+  text-align: center;
+}
+
+.lobby-brand {
+  margin: 0 0 8px;
+  font-size: clamp(42px, 12vw, 64px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #e2b56b;
+  line-height: 1;
+}
+
+.lobby-panel h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 600;
+  opacity: 0.92;
+}
+
+.lobby-sub {
+  margin: 0 0 28px;
+  opacity: 0.7;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.lobby-actions {
+  display: grid;
+  gap: 12px;
+}
+
+.lobby-btn {
+  padding: 14px 18px;
+  border: 1px solid rgba(210, 180, 130, 0.4);
+  background: rgba(28, 22, 16, 0.9);
+  color: #f2e6d4;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.lobby-btn.primary {
+  background: linear-gradient(180deg, #6b4424, #3d2614);
+  border-color: #e2b56b;
+  font-weight: 700;
+}
+
+.lobby-btn.ghost {
+  background: transparent;
+}
+
+.lobby-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.lobby-join {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.lobby-join input {
+  padding: 14px 12px;
+  border: 1px solid rgba(210, 180, 130, 0.35);
+  background: rgba(10, 8, 6, 0.75);
+  color: #f2e6d4;
+  letter-spacing: 0.18em;
+  text-align: center;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.lobby-waiting {
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+.lobby-code {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  padding: 12px 8px 12px 20px;
+  border: 1px solid rgba(226, 181, 107, 0.5);
+  background: rgba(18, 14, 10, 0.8);
+  color: #e2b56b;
+}
+
+.lobby-conn {
+  font-size: 12px;
+  opacity: 0.65;
+}
+
+.lobby-error {
+  margin: 0;
+  color: #e87a6a;
+  font-size: 13px;
+}

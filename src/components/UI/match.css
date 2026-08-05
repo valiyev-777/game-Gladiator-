@@ -1,0 +1,61 @@
+.match-root {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: grid;
+  place-items: center;
+  background: rgba(8, 4, 4, 0.72);
+  color: #f2e6d4;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  pointer-events: auto;
+}
+
+.match-card {
+  text-align: center;
+  padding: 28px 32px;
+  border: 1px solid rgba(210, 180, 130, 0.45);
+  background: rgba(14, 11, 9, 0.92);
+  width: min(360px, 92vw);
+}
+
+.match-card h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+  color: #e2b56b;
+}
+
+.match-card p {
+  margin: 0 0 18px;
+  opacity: 0.8;
+}
+
+.match-actions {
+  display: grid;
+  gap: 10px;
+}
+
+.match-btn {
+  padding: 12px 16px;
+  border: 1px solid rgba(210, 180, 130, 0.4);
+  background: rgba(40, 30, 22, 0.9);
+  color: #f2e6d4;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.match-btn.primary {
+  border-color: #e2b56b;
+  background: #2a1c12;
+  font-weight: 700;
+}
+
+.match-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.match-votes {
+  margin-top: 14px !important;
+  font-size: 12px;
+  opacity: 0.65 !important;
+}
